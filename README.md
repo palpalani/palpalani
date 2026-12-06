@@ -22,8 +22,8 @@ I have been building web and SaaS systems since 2002. I set architecture and eng
 
 ## Recent work
 
-- **TarpsNow AI** — Internal sales analyst, release v1.0.0 (25 September 2026). A Strands supervisor on Amazon Bedrock AgentCore calls an Odoo analyst and a document analyst. Employees ask in plain language and see the work: SQL, row counts, the Postgres role, data age, and document sources. Odoo lands in Postgres and dbt builds the marts. Documents come from a Bedrock Knowledge Base over Google Drive, plus the mailboxes that person may read. Every query runs as a Postgres role scoped to the asker’s department.
-- **[FactualMinds AI Agents](https://factualminds.com/ai-agents)** — The public practice for finding, building, and running eCommerce agents on AWS: support, sales, operations, inventory, and knowledge. Anything that moves money stops for a human approval.
+- **TarpsNow AI** — Internal sales analyst, release v1.15.0 (6 December 2026). A Strands supervisor on Amazon Bedrock AgentCore calls an Odoo analyst and a document analyst. Employees ask in plain language and see the work: SQL, row counts, the Postgres role, data age, and document sources. Odoo lands in Postgres and dbt builds the marts. Documents come from a Bedrock Knowledge Base over Google Drive, plus the mailboxes that person may read. Every query runs as a Postgres role scoped to the asker’s department. The same system includes a customer contact centre on Amazon Connect, in staging, where phone and email reach an agent that answers order-status questions and then hands off to a person.
+- **[FactualMinds AI Agents](https://factualminds.com/ai-agents)** — The public practice for finding, building, and running eCommerce agents on AWS: support, sales, operations, inventory, and knowledge. Anything that moves money stops for a human approval. The first step is a 2–4 week readiness assessment. CareBridge is the ready-built post-purchase support agent.
 
 ## Open source
 
@@ -44,7 +44,7 @@ Laravel tools maintained from production problems:
 
 **Data:** MySQL, PostgreSQL, Redis
 
-**Automation:** n8n, LLM workflow automation
+**Automation:** n8n, LLM workflow automation, Strands Agents, Amazon Bedrock AgentCore, Amazon Connect
 
 **Commerce:** Shopify, WooCommerce, and related store platforms
 
